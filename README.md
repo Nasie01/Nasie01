@@ -47,7 +47,7 @@ Comprehensive analysis of customer churn patterns to identify key drivers of att
 
 ## Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/анастасія-лановик-b8801b297)
+[LinkedIn Profile](https://www.linkedin.com/in/анастасія-лановик-b8801b297)
 
 ## Current Focus
 
