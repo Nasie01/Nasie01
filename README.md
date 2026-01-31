@@ -41,10 +41,6 @@ Comprehensive analysis of customer churn patterns to identify key drivers of att
 - Data storytelling
 - Report generation
 
-## GitHub Stats
-
-![Anastasiia's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nasie01&show_icons=true&theme=radical)
-
 ## Let's Connect
 
 [LinkedIn Profile](https://www.linkedin.com/in/анастасія-лановик-b8801b297)
